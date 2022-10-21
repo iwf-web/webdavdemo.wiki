@@ -5,6 +5,8 @@ At IWF Web Solutions, we are building enterprise grade administrative software w
 Our current solution for this recurring requirement is a document entity that we store in the database, which allows to track different versions of a file and also have a "current" version, pointing to the actual files on the filesystem.
  This functionality is showcased in isolation in a simple demo repository: https://github.com/iwf-web/webdavdemo/   The drawback is that you have to download, edit and reupload, if you want to change a file. A better solution would enable editing the file directly. For MS Office, this is supported over WebDAV.  Mission:
 Build a service that can be run in isolation, which can serve office documents via WebDAV, and showcase the usage from front end within the demo app (or something equivalent).
+
+## Your mission
 * Free choice of platform and components, but the proposed solution should work within our docker stack for the demo repository.
 * Files should not be generally exposed, but access should be authorized via the demo app, which still "owns" all files.
     * The filesystem contents should not be accessible through WebDAV links in general, but only the specific file requested over API
