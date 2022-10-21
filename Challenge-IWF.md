@@ -1,5 +1,3 @@
-# Challenge IWF
-
 ## Background
 At IWF Web Solutions, we are building enterprise grade administrative software with PHP/Symfony.  Customers are expecting some document management functionality: E.g. attach word files to business cases, and update them under certain conditions.
 Our current solution for this recurring requirement is a document entity that we store in the database, which allows to track different versions of a file and also have a "current" version, pointing to the actual files on the filesystem.
