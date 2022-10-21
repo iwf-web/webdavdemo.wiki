@@ -15,11 +15,10 @@ Build a service that can be run in isolation, which can serve office documents v
 * During edit, file should be locked
 * Should run for MS Office documents on major browsers on win and mac without plugins. 
 
-Expected output:
+## Expected output
 * Server app as a container, which is called from the demo app e.g. to expose a certain file
 * Modification of the demo app for API calls and frontend code for edit functionality
 * showcase how the containers interact
 
-Similar solutions:
-
+## Similar solutions
 Online Demo of IT Hit WebDAV AJAX Library (https://www.webdavsystem.com/ajax/) // this could be used as part of the solution too
